@@ -34,3 +34,4 @@ For synthetic smoke checks:
 ```bash
 python -m unittest discover -s tests
 ```
+## DAAD should be acquired from U of Toronto directly
